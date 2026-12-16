@@ -14,17 +14,17 @@
     "size_mb": 360.7,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
   },
-  "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.2.0/LibyanSchoolSystem-2.2.0.deb",
-    "sha256": "1e2e023fa123dd7d233f4718644b1665782b35d708579728a32e3cd6acab4643",
-    "size_mb": 243.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
-  },
   "appimage": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.2.0/LibyanSchoolSystem-2.2.0.AppImage",
     "sha256": "8d2ad76073273f8f4f71c676d89262bdeb354a54e7dd72b69a01d66f62dfc4d2",
     "size_mb": 325.4,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
   },
-  "dependencies": {}
+  "dependencies": {},
+  "deb": {
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.2.0/LibyanSchoolSystem-2.2.0.deb",
+    "sha256": "1e2e023fa123dd7d233f4718644b1665782b35d708579728a32e3cd6acab4643",
+    "size_mb": 243.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
+  }
 }
