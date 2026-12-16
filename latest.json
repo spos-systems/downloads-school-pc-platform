@@ -1,12 +1,12 @@
 {
-  "latest_version": "2.2.0",
+  "latest_version": "2.3.0",
   "min_supported_version": "1.0.0",
   "changelog": "## ما الجديد لكم ببساطة\n\n- خصوصية بياناتكم محكمة: الحزمة تحمل قالباً نظيفاً فارغاً من أي بيانات — مدرستكم تبدأ ببياناتها هي فقط، ومعالج الإعداد الأول يطلب اسم المدير وكلمة المرور التي تختارونها.\n- الاقتران بين الأجهزة (الهواتف والأجهزة الفرعية) أصبح مشفراً بالكامل — لا كلمات مرور نصية على الشبكة إطلاقاً.\n- أُغلقت ثغرات كانت تسمح بتنفيذ أوامر على الخادم عبر مدخلات مدسوسة، وأُقفلت مسارات الإعداد الأول أمام أي جهاز غريب.\n- سر التوقيع لكل تثبيت صار فريداً.",
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.2.0/LibyanSchoolSystem-Windows-2.2.0.zip",
-    "sha256": "5b931da3018646dbc57fd789c4a23a5e4146e6bca5d4006f63039fc62329b95b",
-    "size_mb": 360.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/LibyanSchoolSystem-Windows-2.3.0.zip",
+    "sha256": "fff1159f3d22532d9006934fed96de0e788b140b9c6ed4d667f8e7501cb2bc89",
+    "size_mb": 360.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.0"
   },
   "windows": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.2.0/LibyanSchoolSystem-Windows-2.2.0.zip",
@@ -26,5 +26,11 @@
     "sha256": "1e2e023fa123dd7d233f4718644b1665782b35d708579728a32e3cd6acab4643",
     "size_mb": 243.3,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.2.0"
+  },
+  "wpf_installer": {
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/LibyanSchoolSystem-Setup-2.3.0.zip",
+    "sha256": "324cb4090cee4afdc73a4c9187c86a019ec929902f7826988eacc2719b1538d9",
+    "size_mb": 71.0,
+    "note": "فكّوا الضغط وشغّلوا SchoolSystem.Installer.exe — المثبّت الرسمي WPF"
   }
 }
