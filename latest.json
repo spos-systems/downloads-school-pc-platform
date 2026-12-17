@@ -1,48 +1,48 @@
 {
-  "latest_version": "2.3.2",
+  "latest_version": "2.3.3",
   "min_supported_version": "2.0.0",
-  "changelog": "أصلحنا عطلين مهمين في النسخة السابقة: الأول منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) والثاني اختصار سطح المكتب الذي لم يظهر لدى بعض المستخدمين — يُنشأ الآن دائماً ويُعاد تلقائياً إن فُقد. من كان وصلته النسخة المعطوبة: شغّلوا المثبّت الصغير واضغطوا «إعادة تثبيت» — لا شيء يتغير في بياناتكم نهائياً.",
+  "changelog": "أضفنا خطوة الحصول على الترخيص في معالج الإعداد الأولي: أول تشغيل يفتح المعالج تلقائياً، وآخر خطوة تعرض معرّف جهازك وتتيح طلب ترخيص تجريبي 7 أيام أو تفعيل مفتاح الترخيص أو الشراء عبر واتساب — مع إمكانية التفعيل لاحقاً من لوحة التحكم. النافذة صارت بنمط منظومات المبيعات: تفتح دائماً بملء الشاشة مع بقاء أزرار النافذة (تصغير/تكبير/إغلاق)، واختصار سطح المكتب صار مضموناً بإصلاح إضافي داخل التطبيق نفسه. لا شيء يتكسر: التحديث فوق أي إصدار سابق مباشرة بلا فقدان بيانات.",
   "launcher": {
     "version": "1.0.2",
-    "changelog": "إصلاح اختصار سطح المكتب: يُزرع فور اكتمال نسخ الملفات (لا يفوته فشل لاحق)، ويُعاد تلقائياً عند فقده بمجرد فتح المُطلِق أو تشغيل البرنامج — من فقد الاختصار في النسخة السابقة سيعود له بمجرد تشغيل هذا المثبّت الصغير.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Setup.exe",
-    "sha256": "ff575ef31658f075b12ab4afb6dd9dcc80bb938229214ed18961fe02daf0d6ac",
+    "changelog": "المُطلِق 1.0.2 — يزرع اختصارات سطح المكتب فور اكتمال نسخ الملفات ويعيدها تلقائياً عند فقدها.",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Setup.exe",
+    "sha256": "e7092d9bb558b065e2b65b149e1d20b9935b1774de53bc351cb6fc30cb29cabc",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Windows-x64-v2.3.2.zip",
-    "sha256": "81b80e442a13a0604f9fdc0f3339dd6c542ee3e781da7f5ce417779c17377a10",
-    "size_mb": 249.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.2"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Windows-x64-v2.3.3.zip",
+    "sha256": "43052196452ae7a04762baaf0fa1c6439ee7fdda8264606905c4b037ba22e782",
+    "size_mb": 249.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Windows-x64-v2.3.2.zip",
-    "sha256": "81b80e442a13a0604f9fdc0f3339dd6c542ee3e781da7f5ce417779c17377a10",
-    "size_mb": 249.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.2"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Windows-x64-v2.3.3.zip",
+    "sha256": "43052196452ae7a04762baaf0fa1c6439ee7fdda8264606905c4b037ba22e782",
+    "size_mb": 249.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.zip",
-    "sha256": "fcb89da72a10895841eb8b8808fa01dc9f24d438e62b5017cacda51ded3890cf",
-    "size_mb": 151.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.2"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.zip",
+    "sha256": "867c156bf85d2eba605fd9988a4af5c3b6fc04160a9b5f624699eabc8aff8d01",
+    "size_mb": 159.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage",
-    "sha256": "49d061d05d585acb523ed12f5ccae8a9045cbbb0a9c1d57aaca8a3476b419033",
-    "size_mb": 151.4,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.2"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.AppImage",
+    "sha256": "ae66dba46668bd6f723cdc87c6c76e0ccc0a1ae3233ce1ff2e16dbf0ea6bd31c",
+    "size_mb": 146.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.deb",
-    "sha256": "167a1473638d1794655f2131e8396cbbf3bb79d5340600849c86b2d2e94dc889",
-    "size_mb": 107.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.2"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.deb",
+    "sha256": "be089f6fd6526bcc5454929e46cdbe84944b9f3006f2a3d866b56c1cd89aac53",
+    "size_mb": 113.4,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "installer": {
     "version": "1.0.2",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Setup.exe",
-    "sha256": "ff575ef31658f075b12ab4afb6dd9dcc80bb938229214ed18961fe02daf0d6ac",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Setup.exe",
+    "sha256": "e7092d9bb558b065e2b65b149e1d20b9935b1774de53bc351cb6fc30cb29cabc",
     "size_mb": 0.5
   },
   "patch": null,
