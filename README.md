@@ -4,7 +4,17 @@
 المنصة التي تعمل داخل المدرسة على جهازها الرئيسي وتتصل بها الأجهزة الفرعية وهواتف
 أولياء الأمور عبر الشبكة المحلية، مع ترخيص عبر خادم الشركة الرسمي.
 
-## ما الجديد في الإصدار v2.3.0 — المثبّت الرسمي WPF
+## ما الجديد في الإصدار v2.3.1 — تحديثات تعمل فوراً
+
+- 🌐 **سيرفر التحديثات يعمل فوراً**: إصلاح العنوان الافتراضي في المثبّت والمشغّل —
+  التثبيت عبر الإنترنت والتحديث التلقائي عند كل تشغيل يعملان الآن عند أي مدرسة
+  من أول لحظة، بلا أي إعداد.
+- 🔤 **خطوط عربية مدمجة داخل الحزمة** (Cairo + Tajawal) — واجهة أسرع وأدق حتى
+  بلا إنترنت.
+- 🧰 كل حزم هذا الإصدار مبنية محلياً في بيئة الجلسة الرسمية — لا CI ولا
+  Workflows في المشروع (قرار المالك).
+
+### ما كان جديداً في v2.3.0 — المثبّت الرسمي WPF
 
 - 🧰 **مثبّت WPF عربي كامل**: واجهة تثبيت بخط Cairo، تحقق SHA256، تثبيت ذري
   بنسخة احتياطية واسترجاع تلقائي، مشغّل يفحص التحديثات عند كل تشغيل، وإلغاء
@@ -43,35 +53,35 @@ curl -fsSL https://raw.githubusercontent.com/spos-systems/downloads-school-pc-pl
 > ```
 
 ### ويندوز — المثبّت الرسمي WPF ⭐ (الطريقة الموصى بها)
-نزّلوا **LibyanSchoolSystem-Setup-2.3.0.zip** من الجدول أدناه، فكّوا الضغط، وشغّلوا
+نزّلوا **LibyanSchoolSystem-Setup-2.3.1.zip** من الجدول أدناه، فكّوا الضغط، وشغّلوا
 **SchoolSystem.Installer.exe** — معالج تثبيت عربي كامل (خط Cairo) يختار مجلد
 التثبيت، ينزّل أحدث نسخة، يتحقق من بصمتها، يثبّت بنسخة احتياطية واسترجاع تلقائي،
 ويضع الاختصارات ومدخل «إزالة التثبيت» في إعدادات Windows.
 
 لِتثبيت **دون اتصال بالإنترنت**: ضعوا حزمة
-`LibyanSchoolSystem-Windows-2.3.0.zip` في نفس مجلد المثبّت باسم `app-package.zip`.
+`LibyanSchoolSystem-Windows-2.3.1.zip` في نفس مجلد المثبّت باسم `app-package.zip`.
 
 > المثبّت الرسمي للمنظومة هو WPF — لا NSIS بعد اليوم (قرار معماري من المالك).
 
 #### نسخة ويندوز المحمولة (بلا تثبيت)
 حمّل الحزمة من الجدول أدناه، فك الضغط، وشغّل `LibyanSchoolSystem.exe` مباشرة.
 
-## تنزيل مباشر للحزم (v2.3.0)
+## تنزيل مباشر للحزم (v2.3.1)
 
 > **قاعدة النشر (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة واحدة — لا نسخ
 > ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
 
 | الجهاز | الملف |
 | --- | --- |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-2.3.0.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/LibyanSchoolSystem-2.3.0.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-2.3.0.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/LibyanSchoolSystem-2.3.0.AppImage) |
-| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-2.3.0.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/LibyanSchoolSystem-Windows-2.3.0.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.0/SHA256SUMS.txt) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-2.3.1.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-2.3.1.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-2.3.1.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-2.3.1.AppImage) |
+| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-2.3.1.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-Windows-2.3.1.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
 ```bash
-sudo apt install ./LibyanSchoolSystem-2.3.0.deb
+sudo apt install ./LibyanSchoolSystem-2.3.1.deb
 ```
 
 > ⚠️ **مركز تطبيقات أوبونتو (الواجهة الرسومية) لا يثبّت ملفات .deb المحلية** في
@@ -82,7 +92,7 @@ sudo apt install ./LibyanSchoolSystem-2.3.0.deb
 بعد التثبيت ستجد «منظومة المدارس الليبية» في قائمة التطبيقات. للإزالة:
 `sudo apt remove school-pc-platform`
 (AppImage يعمل مباشرة بدون تثبيت:
-`chmod +x LibyanSchoolSystem-2.3.0.AppImage && ./LibyanSchoolSystem-2.3.0.AppImage`)
+`chmod +x LibyanSchoolSystem-2.3.1.AppImage && ./LibyanSchoolSystem-2.3.1.AppImage`)
 
 ## أول تشغيل — معالج الإعداد
 
