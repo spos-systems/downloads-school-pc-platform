@@ -1,0 +1,6 @@
+507bd63267dfb74bf5487f8724e4c0cf89ebcca76629023f246557df22b3ae6f  LibyanSchoolSystem-Windows-Setup-x64-v2.3.2.exe
+81b80e442a13a0604f9fdc0f3339dd6c542ee3e781da7f5ce417779c17377a10  LibyanSchoolSystem-Windows-x64-v2.3.2.zip
+49d061d05d585acb523ed12f5ccae8a9045cbbb0a9c1d57aaca8a3476b419033  LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage
+167a1473638d1794655f2131e8396cbbf3bb79d5340600849c86b2d2e94dc889  LibyanSchoolSystem-Linux-x64-v2.3.2.deb
+fcb89da72a10895841eb8b8808fa01dc9f24d438e62b5017cacda51ded3890cf  LibyanSchoolSystem-Linux-x64-v2.3.2.zip
+ff575ef31658f075b12ab4afb6dd9dcc80bb938229214ed18961fe02daf0d6ac  LibyanSchoolSystem-Setup.exe
