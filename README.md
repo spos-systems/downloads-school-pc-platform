@@ -93,30 +93,33 @@ https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/dow
 التثبيت، ينزّل أحدث نسخة، يتحقق من بصمتها، يثبّت بنسخة احتياطية واسترجاع تلقائي،
 ويضع الاختصارات ومدخل «إزالة التثبيت» في إعدادات Windows.
 
-لِتثبيت **دون اتصال بالإنترنت**: ضعوا حزمة
-`LibyanSchoolSystem-Windows-2.3.1.zip` في نفس مجلد المثبّت باسم `app-package.zip`.
+لِتثبيت **دون اتصال بالإنترنت**: حمّلوا المثبّت الكامل
+`LibyanSchoolSystem-Windows-Setup-x64-v2.3.2.exe` من الجدول أدناه — ملف واحد
+يحمل كل شيء داخله ويثبّت بلا إنترنت من جهاز بلا شبكة.
 
 > المثبّت الرسمي للمنظومة هو WPF — لا NSIS بعد اليوم (قرار معماري من المالك).
 
 #### نسخة ويندوز المحمولة (بلا تثبيت)
 حمّل الحزمة من الجدول أدناه، فك الضغط، وشغّل `LibyanSchoolSystem.exe` مباشرة.
 
-## تنزيل مباشر للحزم (v2.3.1)
+## تنزيل مباشر للحزم (v2.3.2)
 
 > **قاعدة النشر (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة واحدة — لا نسخ
 > ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
 
 | الجهاز | الملف |
 | --- | --- |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-2.3.1.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-2.3.1.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-2.3.1.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-2.3.1.AppImage) |
-| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-2.3.1.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/LibyanSchoolSystem-Windows-2.3.1.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.1/SHA256SUMS.txt) |
+| ويندوز — المثبّت الكامل دون اتصال | [LibyanSchoolSystem-Windows-Setup-x64-v2.3.2.exe](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Windows-Setup-x64-v2.3.2.exe) |
+| لينكس — محمولة (للمحدّث الذاتي) | [LibyanSchoolSystem-Linux-x64-v2.3.2.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-Linux-x64-v2.3.2.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage) |
+| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-x64-v2.3.2.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/LibyanSchoolSystem-Windows-x64-v2.3.2.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.2/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
 ```bash
-sudo apt install ./LibyanSchoolSystem-2.3.1.deb
+sudo apt install ./LibyanSchoolSystem-Linux-x64-v2.3.2.deb
 ```
 
 > ⚠️ **مركز تطبيقات أوبونتو (الواجهة الرسومية) لا يثبّت ملفات .deb المحلية** في
@@ -127,7 +130,7 @@ sudo apt install ./LibyanSchoolSystem-2.3.1.deb
 بعد التثبيت ستجد «منظومة المدارس الليبية» في قائمة التطبيقات. للإزالة:
 `sudo apt remove school-pc-platform`
 (AppImage يعمل مباشرة بدون تثبيت:
-`chmod +x LibyanSchoolSystem-2.3.1.AppImage && ./LibyanSchoolSystem-2.3.1.AppImage`)
+`chmod +x LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage && ./LibyanSchoolSystem-Linux-x64-v2.3.2.AppImage`)
 
 ## أول تشغيل — معالج الإعداد
 
