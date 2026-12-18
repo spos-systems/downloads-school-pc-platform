@@ -4,7 +4,47 @@
 المنصة التي تعمل داخل المدرسة على جهازها الرئيسي وتتصل بها الأجهزة الفرعية وهواتف
 أولياء الأمور عبر الشبكة المحلية، مع ترخيص عبر خادم الشركة الرسمي.
 
-## ما الجديد في آخر إصدار (v2.3.4) — PostgreSQL المدمجة وإصلاحات بلاغاتكم
+## ما الجديد في آخر إصدار (v2.3.7) — إصلاح عطل إقلاع v2.3.6
+
+**ببساطة:** v2.3.6 كانت تُظهر مربع «خطأ في تشغيل النظام — ReferenceError:
+_c is not defined» ولا يفتح التطبيق نهائياً. أصلحنا السطر المسؤول واختبرنا
+الإقلاع كاملاً قبل النشر:
+
+- **إصلاح عطل إقلاع حرج**: سطر واحد في رقعة v2.3.6 كان يُسقط التطبيق
+  لحظة اكتمال إقلاع الخادم — أصلحناه وبنينا فحص إقلاع يحاكي التطبيق
+  كاملاً (أعدنا إنتاج العطل ثم تحققنا من الشفاء) وصار جزءاً دائماً من
+  فحص الجودة.
+- **توحيد رقم الإصدار في الواجهة**: صار 2.3.7 في كل مكان (البناء السابق
+  كان يعرض 2.3.5 في الواجهة).
+- **محو آخر آثار الحسابات التجريبية**: حقل البريد في الدخول والإعداد لم
+  يعد يقترح admin@school.ly — بطاقة دخول واحدة نظيفة تماماً.
+
+كل مزايا v2.3.6 باقية: حزمة deb كاملة بأيقونة القائمة وسطح المكتب،
+الأيقونة الخضراء في شريط المهام، نافذة دخول ثابتة كنمط منظومة المبيعات
+(التكبير بعد الدخول فقط)، معالج الإعداد التلقائي عند أول تشغيل، والبدء
+النظيف من بيانات التجربة القديمة (البيانات الحقيقية محمية تماماً).
+
+## سجل الإصدارات السابقة
+
+### v2.3.6 — الأيقونة في القائمة والبدء النظيف
+
+- **حزمة deb كاملة فعلاً**: الملف التنفيذي وملف قائمة التطبيقات والأيقونات
+  الكاملة (16→512) كانت ساقطة من الحزمتين السابقتين فالتطبيق لم يكن
+  يظهر في القائمة أصلاً — أعيدت كاملة مع postinst يجدد الفهارس.
+- **الأيقونة الخضراء للمنظومة في شريط المهام وكل مكان** (بدل السقوط
+  لشعار الشركة من الملف التنفيذي القديم).
+- **نافذة دخول/إعداد بمقاس ثابت متمركز** لا يُحجَّم ولا يُكبَّر — التكبير
+  بملء الشاشة بعد الدخول فقط.
+- **بطاقة دخول واحدة بلا حسابات تجريبية** + معالج الإعداد يفتح تلقائياً
+  عند أول تشغيل + بدء نظيف من بيانات «مدرسة طرابلس النموذجية» التجريبية
+  (بيانات المدارس الحقيقية خط أحمر لا تُمس).
+
+### v2.3.5 — الهوية الخضراء المستقلة + PostgreSQL فقط
+
+- هوية المنظومة الخضراء المستقلة (لا ألوان الشركة ولا شعارها في الواجهة)
+  وPostgreSQL مدمجة فقط (لا SQLite) بأسلوب منظومة المبيعات.
+
+### v2.3.4 — PostgreSQL المدمجة وإصلاحات بلاغاتكم
 
 - **إصلاح عطل «Application error» بعد إتمام الإعداد الأولي** — عطلنا الظهور
   بعد إنشاء حساب المدير واختبرنا المعالج كاملاً حتى لوحة التحكم.
@@ -16,8 +56,6 @@
   وبطاقة الدعم فقط، وأصلحنا ظهوره مكسوراً في تذييل معالج الإعداد.
 - **نافذة بأسلوب منظومة المبيعات**: الإعداد والدخول بنافذة عادية متمركزة،
   وبعد الدخول تُفتح بملء الشاشة دائماً.
-
-## سجل الإصدارات السابقة
 
 ### v2.3.3 — الإعداد الأولي والترخيص
 
@@ -115,7 +153,7 @@ https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/dow
 ويضع الاختصارات ومدخل «إزالة التثبيت» في إعدادات Windows.
 
 لِتثبيت **دون اتصال بالإنترنت**: حمّلوا المثبّت الكامل
-`LibyanSchoolSystem-Windows-Setup-x64-v2.3.4.exe` من الجدول أدناه — ملف واحد
+`LibyanSchoolSystem-Windows-Setup-x64-v2.3.7.exe` من الجدول أدناه — ملف واحد
 يحمل كل شيء داخله ويثبّت بلا إنترنت من جهاز بلا شبكة.
 
 > المثبّت الرسمي للمنظومة هو WPF — لا NSIS بعد اليوم (قرار معماري من المالك).
@@ -123,24 +161,24 @@ https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/dow
 #### نسخة ويندوز المحمولة (بلا تثبيت)
 حمّل الحزمة من الجدول أدناه، فك الضغط، وشغّل `LibyanSchoolSystem.exe` مباشرة.
 
-## تنزيل مباشر للحزم (v2.3.4)
+## تنزيل مباشر للحزم (v2.3.7)
 
 > **قاعدة النشر (قرار المالك):** كل حزمة تُرفع باسمها المرقّم مرة واحدة — لا نسخ
 > ثانية بأسماء ثابتة، فلا يضخم المستودع بمرايا مطابقة.
 
 | الجهاز | الملف |
 | --- | --- |
-| ويندوز — المثبّت الكامل دون اتصال | [LibyanSchoolSystem-Windows-Setup-x64-v2.3.4.exe](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-Setup-x64-v2.3.4.exe) |
-| لينكس — محمولة (للمحدّث الذاتي) | [LibyanSchoolSystem-Linux-x64-v2.3.4.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.zip) |
-| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-Linux-x64-v2.3.4.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.deb) |
-| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage) |
-| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-x64-v2.3.4.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-x64-v2.3.4.zip) |
-| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/SHA256SUMS.txt) |
+| ويندوز — المثبّت الكامل دون اتصال | [LibyanSchoolSystem-Windows-Setup-x64-v2.3.7.exe](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Windows-Setup-x64-v2.3.7.exe) |
+| لينكس — محمولة (للمحدّث الذاتي) | [LibyanSchoolSystem-Linux-x64-v2.3.7.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.zip) |
+| لينكس — المثبّت ⭐ (أوبونتو/ديبيان) | [LibyanSchoolSystem-Linux-x64-v2.3.7.deb](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.deb) |
+| لينكس — محمول بلا تثبيت (أي توزيعة) | [LibyanSchoolSystem-Linux-x64-v2.3.7.AppImage](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.AppImage) |
+| ويندوز — حزمة كاملة (zip) | [LibyanSchoolSystem-Windows-x64-v2.3.7.zip](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Windows-x64-v2.3.7.zip) |
+| البصمات | [SHA256SUMS.txt](https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/SHA256SUMS.txt) |
 
 ### 🐧 تثبيت لينكس عبر حزمة .deb (أوبونتو/ديبيان)
 نزّل الحزمة من الجدول أعلاه، ثم من الطرفية داخل مجلد التنزيلات:
 ```bash
-sudo apt install ./LibyanSchoolSystem-Linux-x64-v2.3.4.deb
+sudo apt install ./LibyanSchoolSystem-Linux-x64-v2.3.7.deb
 ```
 
 > ⚠️ **مركز تطبيقات أوبونتو (الواجهة الرسومية) لا يثبّت ملفات .deb المحلية** في
@@ -151,7 +189,7 @@ sudo apt install ./LibyanSchoolSystem-Linux-x64-v2.3.4.deb
 بعد التثبيت ستجد «منظومة المدارس الليبية» في قائمة التطبيقات. للإزالة:
 `sudo apt remove school-pc-platform`
 (AppImage يعمل مباشرة بدون تثبيت:
-`chmod +x LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage && ./LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage`)
+`chmod +x LibyanSchoolSystem-Linux-x64-v2.3.7.AppImage && ./LibyanSchoolSystem-Linux-x64-v2.3.7.AppImage`)
 
 ## أول تشغيل — معالج الإعداد
 
