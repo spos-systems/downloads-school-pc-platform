@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.3.3",
+  "latest_version": "2.3.4",
   "min_supported_version": "2.0.0",
-  "changelog": "أصلحنا عطلاً منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) — من ثبّت النسخة السابقة فعليه فقط إعادة تشغيل المثبّت الصغير والضغط على «إعادة تثبيت»: لا تُمسّ بياناتكم نهائياً. أضفنا خطوة الحصول على الترخيص في معالج الإعداد الأولي: أول تشغيل يفتح المعالج تلقائياً، وآخر خطوة تعرض معرّف جهازك وتتيح طلب ترخيص تجريبي 7 أيام أو تفعيل مفتاح الترخيص أو الشراء عبر واتساب — مع إمكانية التفعيل لاحقاً من لوحة التحكم. النافذة صارت بنمط منظومات المبيعات: تفتح دائماً بملء الشاشة مع بقاء أزرار النافذة (تصغير/تكبير/إغلاق)، واختصار سطح المكتب صار مضموناً بإصلاح إضافي داخل التطبيق نفسه. لا شيء يتكسر: التحديث فوق أي إصدار سابق مباشرة بلا فقدان بيانات.",
+  "changelog": "أصلحنا عطلاً كان يظهر مباشرة بعد إتمام الإعداد الأولي (صفحة خطأ بيضاء)، واستبدلنا أيقونة المنظومة بأيقونة تعليمية خاصة بها بدل شعار الشركة، وأصلحنا ظهور شعار الشركة مكسوراً في تذييل معالج الإعداد. كما صارت قاعدة البيانات PostgreSQL مدمجة داخل التطبيق بالكامل (لا SQLite ولا أي تثبيت يدوي بعد اليوم — تعمل تلقائياً بأسلوب منظومة المبيعات)، وبياناتكم القديمة تُنقل إليها تلقائياً عند الترقية دون أي فقد. وصار مظهر النافذة كأسلوب منظومة المبيعات: الإعداد والدخول بنافذة عادية، وبعد الدخول تُفتح النافذة بملء الشاشة دائماً. أصلحنا عطلاً منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) — من ثبّت النسخة السابقة فعليه فقط إعادة تشغيل المثبّت الصغير والضغط على «إعادة تثبيت»: لا تُمسّ بياناتكم نهائياً. أضفنا خطوة الحصول على الترخيص في معالج الإعداد الأولي: أول تشغيل يفتح المعالج تلقائياً، وآخر خطوة تعرض معرّف جهازك وتتيح طلب ترخيص تجريبي 7 أيام أو تفعيل مفتاح الترخيص أو الشراء عبر واتساب — مع إمكانية التفعيل لاحقاً من لوحة التحكم. النافذة صارت بنمط منظومات المبيعات: تفتح دائماً بملء الشاشة مع بقاء أزرار النافذة (تصغير/تكبير/إغلاق)، واختصار سطح المكتب صار مضموناً بإصلاح إضافي داخل التطبيق نفسه. لا شيء يتكسر: التحديث فوق أي إصدار سابق مباشرة بلا فقدان بيانات.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يزرع اختصارات سطح المكتب فور اكتمال نسخ الملفات ويعيدها تلقائياً عند فقدها.",
@@ -10,42 +10,42 @@
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Windows-x64-v2.3.3.zip",
-    "sha256": "477fa15e31af63580609f63ffc3ec7a25f8f86b7a9937f3eda2a05c483100ae2",
-    "size_mb": 249.6,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-x64-v2.3.4.zip",
+    "sha256": "aa3de84b901ee7cd3df6e1c5f5877aeb2c2752ec22c8792124880d643db9bef1",
+    "size_mb": 312.1,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Windows-x64-v2.3.3.zip",
-    "sha256": "477fa15e31af63580609f63ffc3ec7a25f8f86b7a9937f3eda2a05c483100ae2",
-    "size_mb": 249.6,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-x64-v2.3.4.zip",
+    "sha256": "aa3de84b901ee7cd3df6e1c5f5877aeb2c2752ec22c8792124880d643db9bef1",
+    "size_mb": 312.1,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.zip",
-    "sha256": "f2b703e9fe519ea94237d2d2120b61acea2a7ef1be13a40d54ceb3953cdf258e",
-    "size_mb": 159.2,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.zip",
+    "sha256": "b2c23e7872bb944fb4ff3e2f32d35684d39279bff686633b959a514fbf26bfe6",
+    "size_mb": 185.2,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.AppImage",
-    "sha256": "9ca32d781abf87dd9a79b1fa0ceaba6a76390246d6bf430d0f8b244ba1e93397",
-    "size_mb": 145.2,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage",
+    "sha256": "bc3b3aeab55fba2a29a8b9ce959727d2b2bbbd4d1d1dc9d94e1d5419555647a6",
+    "size_mb": 86.1,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Linux-x64-v2.3.3.deb",
-    "sha256": "869871f9db69beeb41684c2cdad13ca58fbce9644fa1cb5bec5c2a148205d27e",
-    "size_mb": 108.8,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.deb",
+    "sha256": "736cfe031ffa0e4ef634de9a7670edf57e4438d59d35f5d81aa1c3e9fe4e0a24",
+    "size_mb": 121.4,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "installer": {
     "version": "1.0.2",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Setup.exe",
-    "sha256": "e7092d9bb558b065e2b65b149e1d20b9935b1774de53bc351cb6fc30cb29cabc",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/download/LibyanSchoolSystem-Setup.exe",
+    "sha256": "722882ea7fd7337c57e27842399a598e7bea404b7e8bf4634dd21d7f8a6e481a",
     "size_mb": 0.5
   },
   "patch": null,
   "dependencies": {},
-  "cdn_sync": "r2-2026-12-18T13:20Z"
+  "cdn_sync": "r2-v2.3.4-150147"
 }
