@@ -46,5 +46,6 @@
     "size_mb": 0.5
   },
   "patch": null,
-  "dependencies": {}
+  "dependencies": {},
+  "cdn_sync": "r2-2026-12-18T13:20Z"
 }
