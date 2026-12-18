@@ -1,7 +1,7 @@
 {
-  "latest_version": "2.3.4",
+  "latest_version": "2.3.5",
   "min_supported_version": "2.0.0",
-  "changelog": "أصلحنا عطلاً كان يظهر مباشرة بعد إتمام الإعداد الأولي (صفحة خطأ بيضاء)، واستبدلنا أيقونة المنظومة بأيقونة تعليمية خاصة بها بدل شعار الشركة، وأصلحنا ظهور شعار الشركة مكسوراً في تذييل معالج الإعداد. كما صارت قاعدة البيانات PostgreSQL مدمجة داخل التطبيق بالكامل (لا SQLite ولا أي تثبيت يدوي بعد اليوم — تعمل تلقائياً بأسلوب منظومة المبيعات)، وبياناتكم القديمة تُنقل إليها تلقائياً عند الترقية دون أي فقد. وصار مظهر النافذة كأسلوب منظومة المبيعات: الإعداد والدخول بنافذة عادية، وبعد الدخول تُفتح النافذة بملء الشاشة دائماً. أصلحنا عطلاً منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) — من ثبّت النسخة السابقة فعليه فقط إعادة تشغيل المثبّت الصغير والضغط على «إعادة تثبيت»: لا تُمسّ بياناتكم نهائياً. أضفنا خطوة الحصول على الترخيص في معالج الإعداد الأولي: أول تشغيل يفتح المعالج تلقائياً، وآخر خطوة تعرض معرّف جهازك وتتيح طلب ترخيص تجريبي 7 أيام أو تفعيل مفتاح الترخيص أو الشراء عبر واتساب — مع إمكانية التفعيل لاحقاً من لوحة التحكم. النافذة صارت بنمط منظومات المبيعات: تفتح دائماً بملء الشاشة مع بقاء أزرار النافذة (تصغير/تكبير/إغلاق)، واختصار سطح المكتب صار مضموناً بإصلاح إضافي داخل التطبيق نفسه. لا شيء يتكسر: التحديث فوق أي إصدار سابق مباشرة بلا فقدان بيانات.",
+  "changelog": "هوية المنظومة صارت مستقلة تماماً: أيقونة خضراء تعليمية (كتاب مفتوح وقبعة تخرج بشرابة ذهبية) بدل شعار الشركة ولونها في كل مكان — التطبيق واختصاراته والمثبّت الخفيف والكامل والمشغل والمحدّث وحزم لينكس — وثيم الواجهة كله صار أخضر تعليمياً بدل سماوي الشركة، ولم يبق اسم الشركة ولا شعارها في النوافذ والتذييل والبطاقات (بقيت قناة الدعم الفني فقط: الهاتف والواتساب). كما صارت المنظومة نسخة واحدة شبكية: أُلغيت خطوة «نسخة المنتج» من معالج الإعداد نهائياً — كل تثبيت جهاز رئيسي بقاعدة PostgreSQL المدمجة أو جهاز فرعي يتصل بها عبر الشبكة المحلية، وحرّسنا مسارات الإعداد بعد التهيئة. أصلحنا عطلاً كان يظهر مباشرة بعد إتمام الإعداد الأولي (صفحة خطأ بيضاء)، واستبدلنا أيقونة المنظومة بأيقونة تعليمية خاصة بها بدل شعار الشركة، وأصلحنا ظهور شعار الشركة مكسوراً في تذييل معالج الإعداد. كما صارت قاعدة البيانات PostgreSQL مدمجة داخل التطبيق بالكامل (لا SQLite ولا أي تثبيت يدوي بعد اليوم — تعمل تلقائياً بأسلوب منظومة المبيعات)، وبياناتكم القديمة تُنقل إليها تلقائياً عند الترقية دون أي فقد. وصار مظهر النافذة كأسلوب منظومة المبيعات: الإعداد والدخول بنافذة عادية، وبعد الدخول تُفتح النافذة بملء الشاشة دائماً. أصلحنا عطلاً منع التطبيق من الإقلاع بعد التثبيت (نافذة خطأ عند أول تشغيل) — من ثبّت النسخة السابقة فعليه فقط إعادة تشغيل المثبّت الصغير والضغط على «إعادة تثبيت»: لا تُمسّ بياناتكم نهائياً. أضفنا خطوة الحصول على الترخيص في معالج الإعداد الأولي: أول تشغيل يفتح المعالج تلقائياً، وآخر خطوة تعرض معرّف جهازك وتتيح طلب ترخيص تجريبي 7 أيام أو تفعيل مفتاح الترخيص أو الشراء عبر واتساب — مع إمكانية التفعيل لاحقاً من لوحة التحكم. النافذة صارت بنمط منظومات المبيعات: تفتح دائماً بملء الشاشة مع بقاء أزرار النافذة (تصغير/تكبير/إغلاق)، واختصار سطح المكتب صار مضموناً بإصلاح إضافي داخل التطبيق نفسه. لا شيء يتكسر: التحديث فوق أي إصدار سابق مباشرة بلا فقدان بيانات.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يزرع اختصارات سطح المكتب فور اكتمال نسخ الملفات ويعيدها تلقائياً عند فقدها.",
@@ -10,42 +10,42 @@
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-x64-v2.3.4.zip",
-    "sha256": "aa3de84b901ee7cd3df6e1c5f5877aeb2c2752ec22c8792124880d643db9bef1",
-    "size_mb": 312.1,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Windows-x64-v2.3.5.zip",
+    "sha256": "22c28603279ac670a44051b23a979ea61c41a911048c33dcb597266ecb10f5f7",
+    "size_mb": 312.3,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Windows-x64-v2.3.4.zip",
-    "sha256": "aa3de84b901ee7cd3df6e1c5f5877aeb2c2752ec22c8792124880d643db9bef1",
-    "size_mb": 312.1,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Windows-x64-v2.3.5.zip",
+    "sha256": "22c28603279ac670a44051b23a979ea61c41a911048c33dcb597266ecb10f5f7",
+    "size_mb": 312.3,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.zip",
-    "sha256": "b2c23e7872bb944fb4ff3e2f32d35684d39279bff686633b959a514fbf26bfe6",
-    "size_mb": 185.2,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.zip",
+    "sha256": "410d2ac125cfa30fd025ff1aeee1facd30b4cd395b1e8e3becd7ec3874d9ddf7",
+    "size_mb": 185.4,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.AppImage",
-    "sha256": "bc3b3aeab55fba2a29a8b9ce959727d2b2bbbd4d1d1dc9d94e1d5419555647a6",
-    "size_mb": 86.1,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.AppImage",
+    "sha256": "b0cbeaf2c8984e64ec402298905e65513771f9206160aff8f793599ad6404936",
+    "size_mb": 43.7,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.4/LibyanSchoolSystem-Linux-x64-v2.3.4.deb",
-    "sha256": "736cfe031ffa0e4ef634de9a7670edf57e4438d59d35f5d81aa1c3e9fe4e0a24",
-    "size_mb": 121.4,
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.deb",
+    "sha256": "eb238f3d9595f86d98171e994d79029edd789e2fc209dacd5d7f14a40a37ad6c",
+    "size_mb": 31.2,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "installer": {
     "version": "1.0.2",
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/download/LibyanSchoolSystem-Setup.exe",
-    "sha256": "722882ea7fd7337c57e27842399a598e7bea404b7e8bf4634dd21d7f8a6e481a",
+    "sha256": "49380eca80b7713352645df8a75ce5cd4b4385888eee01b1c74e885f26cde88e",
     "size_mb": 0.5
   },
   "patch": null,
   "dependencies": {},
-  "cdn_sync": "r2-v2.3.4-150147"
+  "cdn_sync": "r2-v2.3.5-162957"
 }
