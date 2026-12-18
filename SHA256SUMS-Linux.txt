@@ -1,1 +1,1 @@
-b1b422fadf4dd0c440e490d5e23c408f9d323b6e8d4a8864e3f61ed1fbe2cb89  LibyanSchoolSystem-Linux-x64-v2.3.5.zip
+913fdca2c9ef7c8fe97217ff5553abe40819a7c5ebe04010e5b3dff75aa67cff  LibyanSchoolSystem-Linux-x64-v2.3.6.zip
