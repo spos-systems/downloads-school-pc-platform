@@ -11,31 +11,31 @@
   },
   "full": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Windows-x64-v2.3.5.zip",
-    "sha256": "22c28603279ac670a44051b23a979ea61c41a911048c33dcb597266ecb10f5f7",
+    "sha256": "146aa28f61a1e7730165e885d11cfabce54f38948025ebbf090212761558de6f",
     "size_mb": 312.3,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "windows": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Windows-x64-v2.3.5.zip",
-    "sha256": "22c28603279ac670a44051b23a979ea61c41a911048c33dcb597266ecb10f5f7",
+    "sha256": "146aa28f61a1e7730165e885d11cfabce54f38948025ebbf090212761558de6f",
     "size_mb": 312.3,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "linux": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.zip",
-    "sha256": "410d2ac125cfa30fd025ff1aeee1facd30b4cd395b1e8e3becd7ec3874d9ddf7",
+    "sha256": "b1b422fadf4dd0c440e490d5e23c408f9d323b6e8d4a8864e3f61ed1fbe2cb89",
     "size_mb": 185.4,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "appimage": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.AppImage",
-    "sha256": "b0cbeaf2c8984e64ec402298905e65513771f9206160aff8f793599ad6404936",
+    "sha256": "d0c0798e52f35257d955a4a5ccb3cdfd35c976956c99f47f39f0651e7ac91553",
     "size_mb": 43.7,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
   "deb": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.5/LibyanSchoolSystem-Linux-x64-v2.3.5.deb",
-    "sha256": "eb238f3d9595f86d98171e994d79029edd789e2fc209dacd5d7f14a40a37ad6c",
+    "sha256": "a4c7439d402309db9cd575e92bfe5e152de2e04f81dbdd8868576b980ff0f5a4",
     "size_mb": 31.2,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.3"
   },
@@ -47,5 +47,5 @@
   },
   "patch": null,
   "dependencies": {},
-  "cdn_sync": "r2-v2.3.5-162957"
+  "cdn_sync": "r2-v2.3.5-164626"
 }
