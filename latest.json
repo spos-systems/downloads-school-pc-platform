@@ -1,48 +1,48 @@
 {
-  "latest_version": "2.4.0",
+  "latest_version": "2.5.0",
   "min_supported_version": "2.0.0",
-  "changelog": "الإصدار 2.4.0 — أخذ كل شيء من منظومة المبيعات المرجعية كما طلبت: في المحلي لا يوجد متصفح إطلاقاً (الجهاز الفرعي يعمل بنفس البرنامج من نافذته)، لا كلمة sqlite في معلومات الجهاز (PostgreSQL فقط)، الدخول باسم المستخدم بلا أي بريد إلكتروني في النسخة المحلية، إصلاح جذر شعار الشركة في شريط المهام (الأيقونة الآن داخل الحزمة بجوار البرنامج بأسلوب المرجع)، قفل المثيل الواحد فلا نسختين تتنازعان قاعدة البيانات، شريط نافذة الدخول بزر الإغلاق وحده أقصى اليسار (نافذة الدخول بمقاس ثابت لا يُحجَّم ولا يُكبَّر)، أيقونة قائمة التطبيقات وسطح المكتب على لينكس بمسار مطلق تظهر فوراً، ونظرة أولى للتثبيت النظيف مع معالج الإعداد قبل تسجيل الدخول.",
+  "changelog": "الإصدار 2.5.0 — نظام التراخيص والحماية منقول بالحرف من المرجع pos-pc-platform كما طلب المالك: بوابة ترخيص عند الإقلاع تتصل فعلياً بخادم التراخيص (license.spos.ly) وتطلب التجربة تلقائياً (كان لا يصل الخادمَ أي طلب قط)، دروع كاملة: بصمة جهاز مستقرة من معرّف الآلة الحقيقي، ختم ميلاد رباعي يمنع حصاد التجارب بمسح التخزين، حرس زمن مزدوج ضد رجوع الساعة، توقيع RSA-SHA256 وتحقق صارم من رد الخادم، شاشة تفعيل كاملة بQR الفني والدفع بالحوالة، مسار احتياطي عبر بروكسي الترخيص عند قطع Cloudflare، ودجت الترخيص نُقل لليمين فلا يغطي زر الدعم، وأيام التجربة المتبقية تظهر فيه من الترخيص الحي.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Setup.exe",
     "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Windows-x64-v2.4.0.zip",
-    "sha256": "f1cec40edd4cf3c76c256df1063e875a8d6ae65a385ef76d8b12753a6c9efd9b",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
+    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
     "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Windows-x64-v2.4.0.zip",
-    "sha256": "f1cec40edd4cf3c76c256df1063e875a8d6ae65a385ef76d8b12753a6c9efd9b",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
+    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
     "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   },
   "offline": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Windows-x64-v2.4.0.zip",
-    "sha256": "f1cec40edd4cf3c76c256df1063e875a8d6ae65a385ef76d8b12753a6c9efd9b",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
+    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
     "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Linux-x64-v2.4.0.zip",
-    "sha256": "1c31ab1f0f0a81f7e7b7166d6423f956ad24e24a5910376ba54b9c24f727a383",
-    "size_mb": 193.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.zip",
+    "sha256": "9280eb5199aa1d96f1e6eef5457a84de0b23f8fa8483c17c46d35872ac997ded",
+    "size_mb": 193.9,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Linux-x64-v2.4.0.AppImage",
-    "sha256": "128c8becc1a74c323b1ca0a0d5485265a94447f02d76dfd810fe06c910992731",
-    "size_mb": 176.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.AppImage",
+    "sha256": "314cbe0512064335c55f933a9346f645164105196d36307a6f0990710bc0d868",
+    "size_mb": 177.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.4.0/LibyanSchoolSystem-Linux-x64-v2.4.0.deb",
-    "sha256": "4dd0067926354763f4691f84b7a30d5c1f2a39c0bc4b1e54554548300e31b537",
-    "size_mb": 127.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.4.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.deb",
+    "sha256": "9a5def03c29b413a7486819396943c651d73d8ec43ad022c7a4e840814c1e381",
+    "size_mb": 127.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
   }
 }
