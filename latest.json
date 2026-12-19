@@ -1,51 +1,48 @@
 {
-  "latest_version": "2.3.8",
+  "latest_version": "2.3.9",
   "min_supported_version": "2.0.0",
-  "changelog": "إصلاح عطل «نسخة الويب لا تظهر شيئاً»: خادم النظام كان ينهار بعد الإقلاع مباشرة (خطأ في مكتبة تحسين الصور) فتفتح نافذة التطبيق بيضاء وتبقى نسخة الويب في المتصفح فارغة على لينوكس وويندوز. أصلحنا السبب جذرياً وعطلنا تحسين الصور (لا حاجة له في منظومة شبكة محلية) فعاد الخادم حياً وواجهة الويب كاملة. كذلك أعدنا تشغيل قناة التحديث داخل التطبيق (كانت تشير لخادم غير موجود). كل مزايا 2.3.7 باقية: بطاقة دخول واحدة بلا أي حسابات تجريبية، معالج الإعداد الأولي عند أول تشغيل، نافذة دخول ثابتة لا تُحجَّم ولا تُكبَّر (كمنظومة المبيعات)، أيقونة المنظومة في قائمة التطبيقات وسطح المكتب، والشعار الأخضر في شريط المهام وكل مكان. التحديث يثبَّت فوق أي إصدار سابق.",
+  "changelog": "الإصدار 2.3.9 — تركيز على طلباتك كاملة: نافذة الدخول بطاقة واحدة بمقاس ثابت لا يُحجَّم ولا يُكبَّر (كمنظومة المبيعات) والتكبير يتم تلقائياً بعد نجاح الدخول (أصلحنا الخلل الذي كان يُبقي النافذة صغيرة بعد الدخول)، محو الحسابات التجريبية نهائياً من القواعد المختلطة مع حماية مطلقة لحساباتك الحقيقية، الإعداد الأولي يظهر تلقائياً عند أول تشغيل وبدء نظيف تلقائي لأي قاعدة قديمة تجريبية، شعار المنظومة الأخضر في شريط المهام والقائمة وكل مكان، أيقونة قائمة التطبيقات وسطح المكتب على لينكس، وقناة التحديث تعمل.",
   "launcher": {
     "version": "1.0.2",
-    "changelog": "المُطلِق 1.0.2 — يزرع اختصارات سطح المكتب فور اكتمال نسخ الملفات ويعيدها تلقائياً عند فقدها.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Setup.exe",
+    "changelog": "المُطلِق 1.0.2 — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Setup.exe",
     "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Windows-x64-v2.3.8.zip",
-    "sha256": "029f3b814bf2a3692387fa57a8959d7060a2fa0f6a44ef7a1f97c9bda8f4fbc5",
-    "size_mb": 326.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Windows-x64-v2.3.9.zip",
+    "sha256": "1c645d680df05cc733d3e5272f34daa7fbb3828a219efbe92d133b1ab636284b",
+    "size_mb": 326.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Windows-x64-v2.3.8.zip",
-    "sha256": "029f3b814bf2a3692387fa57a8959d7060a2fa0f6a44ef7a1f97c9bda8f4fbc5",
-    "size_mb": 326.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Windows-x64-v2.3.9.zip",
+    "sha256": "1c645d680df05cc733d3e5272f34daa7fbb3828a219efbe92d133b1ab636284b",
+    "size_mb": 326.8,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
+  },
+  "offline": {
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Windows-Setup-x64-v2.3.9.exe",
+    "sha256": "11bbc7c841d6cb24a780a9411788d96d93a0571bab441bc973833ebdc19ee76b",
+    "size_mb": 327.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.zip",
-    "sha256": "488cdc709103ed5911c7b72c21b9311e20a3dd2d9bd9edd63f407147212d1a45",
-    "size_mb": 193.6,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Linux-x64-v2.3.9.zip",
+    "sha256": "521d5542a9ade48092c3c06c1a65d6eb6cd002907dbba0edc212049594ff23a6",
+    "size_mb": 193.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.AppImage",
-    "sha256": "c962e2d47b0d7eacb1639020f71cf7cb03f60e21ccf5084ae71c32f25c581ec0",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Linux-x64-v2.3.9.AppImage",
+    "sha256": "c3d1000510739f5b59a3e6d9b7c6608f7724e86b2fe9213862bca547c45556d0",
     "size_mb": 175.5,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.deb",
-    "sha256": "ab2594e97576f51b3cad99b55c235014404d9cc624cae53d9a0125746d39b8af",
-    "size_mb": 127.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
-  },
-  "installer": {
-    "version": "1.0.2",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/latest/download/LibyanSchoolSystem-Setup.exe",
-    "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
-    "size_mb": 0.5
-  },
-  "patch": null,
-  "dependencies": {},
-  "cdn_sync": "r2-v2.3.8-local"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.9/LibyanSchoolSystem-Linux-x64-v2.3.9.deb",
+    "sha256": "2ddfb3100bfa151a077d7b7027ef13d95174177f8064a2cd76d9eddf0b47b1d0",
+    "size_mb": 127.3,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.9"
+  }
 }
