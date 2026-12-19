@@ -1,43 +1,43 @@
 {
-  "latest_version": "2.3.7",
+  "latest_version": "2.3.8",
   "min_supported_version": "2.0.0",
-  "changelog": "إصلاح عطل إقلاع حاسم ظهر مع v2.3.6: مربع «خطأ في تشغيل النظام — تعذر بدء تشغيل خادم النظام — ReferenceError: _c is not defined» كان يمنع فتح التطبيق نهائياً بعد التثبيت. السبب سطر واحد في رقعة v2.3.6 على الملف المشغَّل كتب اسم متغير خاطئاً فأسقط التطبيق لحظة اكتمال إقلاع الخادم. أصلحناه وأعدنا إنتاج العطل حرفياً بفحص يشغّل سلسلة الإقلاع كاملة، ثم تحققنا أن النافذة تفتح سليمة قبل النشر — وصار هذا الفحص جزءاً دائماً من فحص الجودة. كذلك وحّدنا رقم الإصدار المعروض في الواجهة (2.3.7 في كل مكان بدل 2.3.5 القديم) ومحونا آخر أثر للحسابات التجريبية من حقلي الدخول والإعداد (placeholder البريد التجريبي)، وحذفنا شعار الشركة غير المستعمل من المستودع نهائياً. كل مزايا v2.3.6 باقية كما هي: حزمة deb كاملة بأيقونة القائمة وسطح المكتب، الأيقونة الخضراء في شريط المهام، نافذة دخول ثابتة كنمط منظومة المبيعات، بطاقة دخول واحدة بلا حسابات تجريبية، معالج الإعداد التلقائي عند أول تشغيل، والبدء النظيف من بيانات التجربة القديمة (البيانات الحقيقية محمية تماماً). التحديث فوق أي إصدار سابق مباشرة.",
+  "changelog": "إصلاح عطل «نسخة الويب لا تظهر شيئاً»: خادم النظام كان ينهار بعد الإقلاع مباشرة (خطأ في مكتبة تحسين الصور) فتفتح نافذة التطبيق بيضاء وتبقى نسخة الويب في المتصفح فارغة على لينوكس وويندوز. أصلحنا السبب جذرياً وعطلنا تحسين الصور (لا حاجة له في منظومة شبكة محلية) فعاد الخادم حياً وواجهة الويب كاملة. كذلك أعدنا تشغيل قناة التحديث داخل التطبيق (كانت تشير لخادم غير موجود). كل مزايا 2.3.7 باقية: بطاقة دخول واحدة بلا أي حسابات تجريبية، معالج الإعداد الأولي عند أول تشغيل، نافذة دخول ثابتة لا تُحجَّم ولا تُكبَّر (كمنظومة المبيعات)، أيقونة المنظومة في قائمة التطبيقات وسطح المكتب، والشعار الأخضر في شريط المهام وكل مكان. التحديث يثبَّت فوق أي إصدار سابق.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يزرع اختصارات سطح المكتب فور اكتمال نسخ الملفات ويعيدها تلقائياً عند فقدها.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.3/LibyanSchoolSystem-Setup.exe",
-    "sha256": "e7092d9bb558b065e2b65b149e1d20b9935b1774de53bc351cb6fc30cb29cabc",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Setup.exe",
+    "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Windows-x64-v2.3.7.zip",
-    "sha256": "6e97ee62873fd49984f97ff19b15a82466a44784d4d8d3a4dd5710234074cd91",
-    "size_mb": 311.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.7"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Windows-x64-v2.3.8.zip",
+    "sha256": "029f3b814bf2a3692387fa57a8959d7060a2fa0f6a44ef7a1f97c9bda8f4fbc5",
+    "size_mb": 326.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Windows-x64-v2.3.7.zip",
-    "sha256": "6e97ee62873fd49984f97ff19b15a82466a44784d4d8d3a4dd5710234074cd91",
-    "size_mb": 311.7,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.7"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Windows-x64-v2.3.8.zip",
+    "sha256": "029f3b814bf2a3692387fa57a8959d7060a2fa0f6a44ef7a1f97c9bda8f4fbc5",
+    "size_mb": 326.7,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.zip",
-    "sha256": "6497bde92b21663ef01285b44a575bdcd6e03ad1e3087093f0eee3086cbba1b1",
-    "size_mb": 184.8,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.7"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.zip",
+    "sha256": "488cdc709103ed5911c7b72c21b9311e20a3dd2d9bd9edd63f407147212d1a45",
+    "size_mb": 193.6,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.AppImage",
-    "sha256": "bee959a46d7fb0b1a5fe598793a88113d3266f31bcbe09498d2fdabc37a17936",
-    "size_mb": 167.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.7"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.AppImage",
+    "sha256": "c962e2d47b0d7eacb1639020f71cf7cb03f60e21ccf5084ae71c32f25c581ec0",
+    "size_mb": 175.5,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.7/LibyanSchoolSystem-Linux-x64-v2.3.7.deb",
-    "sha256": "80b283856c51d45e931214d77a329ca73c69540a700ec75cd685bae1486c4c0e",
-    "size_mb": 121.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.7"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.3.8/LibyanSchoolSystem-Linux-x64-v2.3.8.deb",
+    "sha256": "ab2594e97576f51b3cad99b55c235014404d9cc624cae53d9a0125746d39b8af",
+    "size_mb": 127.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.3.8"
   },
   "installer": {
     "version": "1.0.2",
@@ -47,5 +47,5 @@
   },
   "patch": null,
   "dependencies": {},
-  "cdn_sync": "r2-v2.3.7-211344"
+  "cdn_sync": "r2-v2.3.8-local"
 }
