@@ -1,48 +1,48 @@
 {
-  "latest_version": "2.7.0",
+  "latest_version": "2.7.1",
   "min_supported_version": "2.0.0",
-  "changelog": "الإصدار 2.7.0 — بلاغ المالك «نظام الترخيص لازال مضروب» أُصلح من المرجع حرفياً: ودجت التجربة صار حبة المرجع الصغيرة (سطر واحد أسفل اليمين — لا بطاقة كبيرة تحجب الأزرار)، وطلب الترخيص التجريبي خطوة مستقلة داخل معالج الإعداد الأولي (خطوة 3 من 5) بنفس بطاقة المرجع: اسم صاحب الترخيص والهاتف والمدرسة تُدخل هناك ولا يُطلب ترخيص خارج الإعداد الأولي أبداً، و«التالي» مسدود حتى يصدر الترخيص، ونافذة الترقية العائمة من المرجع، وتناقض الحالة (أيام متبقية مقابل «منتهٍ» والنظام يعمل) صار مستحيلاً بنيوياً. كما أُعيد تجميع الحزمة نفسها ببنية التثبيت المجرّبة (بلاغ «فشل التثبيت — الحزمة غير سليمة: الملف التنفيذي مفقود»): LibyanSchoolSystem.exe في جذر الحزمة وresources/app-server خارج الأرشيف كما في كل إصدار سابق — فالمُطلِق والمحدّث والتطبيق كلها تقبلها.",
+  "changelog": "الإصدار 2.7.1 — بلاغ المالك «اشتغل ولاكن لااري ودجت المتبقي ولا اي شي» أُصلح: ودجت أيام التجربة المتبقية صارت على كل صفحة داخل التطبيق كما في المرجع pos-pc-platform (الحبة داخل AppShell قشرة كل الصفحات) — لا في لوحة المعلومات وحدها؛ وتُبنى الحبة بعد اكتمال التحقق عند الإقلاع فتظهر فوراً عند الفتح (كانت تُبنى قبله فتبقى خفية حتى دورة الستين ثانية — عيب مثبت بالمعاينة الحية)؛ والسياقات غير المُبوّبة (الجهاز الفرعي/المتصفح) تقرأ ترخيصها المخزّن فتظهر الحبة أيضاً؛ ونافذة الترقية العائمة تفتح من الحبة في أي صفحة. مكتبتا الترخيص والحماية المنقولتان بالحرف لم تُلمسا.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Setup.exe",
     "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Windows-x64-v2.7.1.zip",
+    "sha256": "2eca56ea9f3d45c527cdc6a2c7012f62d35c84dd7ef5cf2e0aac36024bcacc3a",
     "size_mb": 327.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Windows-x64-v2.7.1.zip",
+    "sha256": "2eca56ea9f3d45c527cdc6a2c7012f62d35c84dd7ef5cf2e0aac36024bcacc3a",
     "size_mb": 327.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   },
   "offline": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Windows-x64-v2.7.1.zip",
+    "sha256": "2eca56ea9f3d45c527cdc6a2c7012f62d35c84dd7ef5cf2e0aac36024bcacc3a",
     "size_mb": 327.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.zip",
-    "sha256": "a8373e3129b1a0969120cd4a63f3baf501d05e96f3bab877c5f167d2a3d9d3ae",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Linux-x64-v2.7.1.zip",
+    "sha256": "8dd06dd1bffb7230fc05eefd9b297bbf69c49c517a86ee7562c500d43cfa6ef1",
     "size_mb": 193.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.AppImage",
-    "sha256": "5b41e500c5cde01af46cc3009e3b2f6d90b9625abf82bdcdffe9e77f75cbc4c2",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Linux-x64-v2.7.1.AppImage",
+    "sha256": "be17b9e84523dd1f4f0e06144b1ff923ad2a56d8fb290957734f70412e31c6b3",
     "size_mb": 177.1,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.deb",
-    "sha256": "79f131bd6b8f9d98ffd48aa960644a93b74c9bd69bf88624342a8ca16fd9deae",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.1/LibyanSchoolSystem-Linux-x64-v2.7.1.deb",
+    "sha256": "0776c423b8b3b70a569d7b275c8ec29bbb9d892a18697ae262299241da1e511e",
     "size_mb": 127.2,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.1"
   }
 }
