@@ -1,7 +1,7 @@
 {
   "latest_version": "2.7.0",
   "min_supported_version": "2.0.0",
-  "changelog": "الإصدار 2.7.0 — بلاغ المالك «نظام الترخيص لازال مضروب» أُصلح من المرجع حرفياً: ودجت التجربة صار حبة المرجع الصغيرة (سطر واحد أسفل اليمين — لا بطاقة كبيرة تحجب الأزرار)، وطلب الترخيص التجريبي خطوة مستقلة داخل معالج الإعداد الأولي (خطوة 3 من 5) بنفس بطاقة المرجع: اسم صاحب الترخيص والهاتف والمدرسة تُدخل هناك ولا يُطلب ترخيص خارج الإعداد الأولي أبداً، و«التالي» مسدود حتى يصدر الترخيص، ونافذة الترقية العائمة من المرجع، وتناقض الحالة (أيام متبقية مقابل «منتهٍ» والنظام يعمل) صار مستحيلاً بنيوياً: الودجت والبوابة وشاشة المعالج تقرأ كلها من مصدر واحد بحسبة أيام واحدة تُخفي نفسها عند الانتهاء.",
+  "changelog": "الإصدار 2.7.0 — بلاغ المالك «نظام الترخيص لازال مضروب» أُصلح من المرجع حرفياً: ودجت التجربة صار حبة المرجع الصغيرة (سطر واحد أسفل اليمين — لا بطاقة كبيرة تحجب الأزرار)، وطلب الترخيص التجريبي خطوة مستقلة داخل معالج الإعداد الأولي (خطوة 3 من 5) بنفس بطاقة المرجع: اسم صاحب الترخيص والهاتف والمدرسة تُدخل هناك ولا يُطلب ترخيص خارج الإعداد الأولي أبداً، و«التالي» مسدود حتى يصدر الترخيص، ونافذة الترقية العائمة من المرجع، وتناقض الحالة (أيام متبقية مقابل «منتهٍ» والنظام يعمل) صار مستحيلاً بنيوياً. كما أُعيد تجميع الحزمة نفسها ببنية التثبيت المجرّبة (بلاغ «فشل التثبيت — الحزمة غير سليمة: الملف التنفيذي مفقود»): LibyanSchoolSystem.exe في جذر الحزمة وresources/app-server خارج الأرشيف كما في كل إصدار سابق — فالمُطلِق والمحدّث والتطبيق كلها تقبلها.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
@@ -11,38 +11,38 @@
   },
   "full": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "e929089864867c0a686201edf6a00eca568ba8a7f88930f336f8a4b3a195635f",
-    "size_mb": 377.2,
+    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "size_mb": 327.0,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   },
   "windows": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "e929089864867c0a686201edf6a00eca568ba8a7f88930f336f8a4b3a195635f",
-    "size_mb": 377.2,
+    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "size_mb": 327.0,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   },
   "offline": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Windows-x64-v2.7.0.zip",
-    "sha256": "e929089864867c0a686201edf6a00eca568ba8a7f88930f336f8a4b3a195635f",
-    "size_mb": 377.2,
+    "sha256": "fcf6fe0f52ba2341715241c43762c3764f7429264d008120464c42a7325d25b8",
+    "size_mb": 327.0,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   },
   "linux": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.zip",
-    "sha256": "af4aad3aa06d40b6d6ba167a6b93658636b6ce31fdf43ead2cc794b3ab69a801",
-    "size_mb": 353.1,
+    "sha256": "a8373e3129b1a0969120cd4a63f3baf501d05e96f3bab877c5f167d2a3d9d3ae",
+    "size_mb": 193.9,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   },
   "appimage": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.AppImage",
-    "sha256": "4ba93e39f3ab06e7cc1528a3da3a1175a0259fe12c81d352c110bf3b2c78ef08",
-    "size_mb": 336.1,
+    "sha256": "5b41e500c5cde01af46cc3009e3b2f6d90b9625abf82bdcdffe9e77f75cbc4c2",
+    "size_mb": 177.1,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   },
   "deb": {
     "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.7.0/LibyanSchoolSystem-Linux-x64-v2.7.0.deb",
-    "sha256": "b19d7bcc39461302367e2d1dd4eff91fef00921e73d4a4952ffa3df3dd9e942f",
-    "size_mb": 257.5,
+    "sha256": "79f131bd6b8f9d98ffd48aa960644a93b74c9bd69bf88624342a8ca16fd9deae",
+    "size_mb": 127.2,
     "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.7.0"
   }
 }
