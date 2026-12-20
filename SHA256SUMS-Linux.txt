@@ -1,3 +1,3 @@
-4dd0067926354763f4691f84b7a30d5c1f2a39c0bc4b1e54554548300e31b537  LibyanSchoolSystem-Linux-x64-v2.4.0.deb
-1c31ab1f0f0a81f7e7b7166d6423f956ad24e24a5910376ba54b9c24f727a383  LibyanSchoolSystem-Linux-x64-v2.4.0.zip
-128c8becc1a74c323b1ca0a0d5485265a94447f02d76dfd810fe06c910992731  LibyanSchoolSystem-Linux-x64-v2.4.0.AppImage
+b19d7bcc39461302367e2d1dd4eff91fef00921e73d4a4952ffa3df3dd9e942f  LibyanSchoolSystem-Linux-x64-v2.7.0.deb
+af4aad3aa06d40b6d6ba167a6b93658636b6ce31fdf43ead2cc794b3ab69a801  LibyanSchoolSystem-Linux-x64-v2.7.0.zip
+4ba93e39f3ab06e7cc1528a3da3a1175a0259fe12c81d352c110bf3b2c78ef08  LibyanSchoolSystem-Linux-x64-v2.7.0.AppImage
