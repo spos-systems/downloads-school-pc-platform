@@ -1,48 +1,48 @@
 {
-  "latest_version": "2.5.0",
+  "latest_version": "2.6.0",
   "min_supported_version": "2.0.0",
-  "changelog": "الإصدار 2.5.0 — نظام التراخيص والحماية منقول بالحرف من المرجع pos-pc-platform كما طلب المالك: بوابة ترخيص عند الإقلاع تتصل فعلياً بخادم التراخيص (license.spos.ly) وتطلب التجربة تلقائياً (كان لا يصل الخادمَ أي طلب قط)، دروع كاملة: بصمة جهاز مستقرة من معرّف الآلة الحقيقي، ختم ميلاد رباعي يمنع حصاد التجارب بمسح التخزين، حرس زمن مزدوج ضد رجوع الساعة، توقيع RSA-SHA256 وتحقق صارم من رد الخادم، شاشة تفعيل كاملة بQR الفني والدفع بالحوالة، مسار احتياطي عبر بروكسي الترخيص عند قطع Cloudflare، ودجت الترخيص نُقل لليمين فلا يغطي زر الدعم، وأيام التجربة المتبقية تظهر فيه من الترخيص الحي.",
+  "changelog": "الإصدار 2.6.0 — نظام التحديث التلقائي منقول بالحرف من المرجع pos-pc-platform (طلب المالك: «نظام التحديث التلقائي لا يعمل في الاثنين فانسخهم من المرجع»): العملية الرئيسية لم تكن تحمل أي منطق تحديث إطلاقاً (لا فحص ولا تنزيل ولا تطبيق)، والواجهة القديمة كانت تخاطب خادماً وهمياً لا يرد. الآن: قناة latest.json واحدة من مستودع التنزيلات (raw ← jsDelivr ← ملاذ GitHub API) بمهلة 20ث لكل مصدر فلا تعليق، فحص صامت بعد 9ث من الإقلاع + فحص فوري عند تركيب الواجهة + دوري كل 4 ساعات بحارس lastNotifiedVersion (لا إزعاج بعد «لاحقاً»)، إلزامية التحديث عند النزول دون min_supported_version مع بوابة ForceUpdateGate، ويندوز: طريق المثبّت الرسمي حصراً بملاذ رابط ريليز الدائم وفحص حجم عقلاني وبصمة SHA256 إجبارية و--migrate-from، لينكس/AppImage: مسار التحديث الذرّي بمحدّث خارجي (نسخ احتياطي ← تثبيت ← version.json ← إعادة تشغيل) مع استرجاع كامل عند أي فشل، ونتيجة آخر تحديث تُقرأ عند الإقلاع، و--school-update-selftest لفحص القناة من سطر الأوامر.",
   "launcher": {
     "version": "1.0.2",
     "changelog": "المُطلِق 1.0.2 — يقرأ القناة ديناميكياً ويزرع الاختصارات تلقائياً.",
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Setup.exe",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Setup.exe",
     "sha256": "41172fddf59af57698caef4eca130e27bce2c145da0b949b9e31c96a2a7b80e5",
     "size_mb": 0.5
   },
   "full": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
-    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
-    "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Windows-x64-v2.6.0.zip",
+    "sha256": "7084a6859e1ff14c571dc02382bfb1ae8eafe06b1756da86a6d000969cfd7c36",
+    "size_mb": 327.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   },
   "windows": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
-    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
-    "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Windows-x64-v2.6.0.zip",
+    "sha256": "7084a6859e1ff14c571dc02382bfb1ae8eafe06b1756da86a6d000969cfd7c36",
+    "size_mb": 327.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   },
   "offline": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Windows-x64-v2.5.0.zip",
-    "sha256": "ed232d4b0c8e06fffedd1125fec3567c32ad033b084026e4de5f04f53851b66e",
-    "size_mb": 326.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Windows-x64-v2.6.0.zip",
+    "sha256": "7084a6859e1ff14c571dc02382bfb1ae8eafe06b1756da86a6d000969cfd7c36",
+    "size_mb": 327.0,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   },
   "linux": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.zip",
-    "sha256": "9280eb5199aa1d96f1e6eef5457a84de0b23f8fa8483c17c46d35872ac997ded",
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Linux-x64-v2.6.0.zip",
+    "sha256": "57462d1f46ff4af20ba7f9432822ae156bd62da0eb943efb48fd1c52d4b60654",
     "size_mb": 193.9,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   },
   "appimage": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.AppImage",
-    "sha256": "314cbe0512064335c55f933a9346f645164105196d36307a6f0990710bc0d868",
-    "size_mb": 177.0,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Linux-x64-v2.6.0.AppImage",
+    "sha256": "a03526cea90586ecabd09c945a716442c6e09acd22859894986ed4ae0b47ccb0",
+    "size_mb": 177.1,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   },
   "deb": {
-    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.5.0/LibyanSchoolSystem-Linux-x64-v2.5.0.deb",
-    "sha256": "9a5def03c29b413a7486819396943c651d73d8ec43ad022c7a4e840814c1e381",
-    "size_mb": 127.3,
-    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.5.0"
+    "url": "https://github.com/spos-systems/downloads-school-pc-platform/releases/download/v2.6.0/LibyanSchoolSystem-Linux-x64-v2.6.0.deb",
+    "sha256": "c602a18d661c9d3c3d1cdbf0c0a84f0ebc95ea3f0062b0e1d4aa204526110af8",
+    "size_mb": 127.2,
+    "changelogUrl": "https://github.com/spos-systems/downloads-school-pc-platform/releases/tag/v2.6.0"
   }
 }
